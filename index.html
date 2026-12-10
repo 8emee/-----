@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="logic.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+
+    <title>مَطرة</title>
+</head>
+    <body>
+
+     <!-- هنا الجزء  العلوي حق روابط التنقل-->
+
+
+<nav>
+    <h4>مَطرة</h4>
+
+    <a href="#menu">منيو</a>
+    <a href="#location">موقع</a>
+    <a href="#contact">تواصل</a>
+</nav>
+
+
+ <!-- هنا بيكون الي بالبديه  يعني الهيرو سكشن-->
+
+ <header class="hero">
+<img src="مقهى مطرة المشرق.png">
+
+ <!----وهنا بيكون الازرار بنحطها فوق المقطع----->
+
+<div class="hero-buttons">
+
+    <a href="#menu">المنيو</a>
+    <a href="#location">الموقع</a>
+
+</div>
+</header>
+
+
+
+
+<main>
+ <!--سكشن ثاني تحت الهيرو يتكلم عن مين هو بس مدري هل احطه هو ولا بداله المنيو-->
+
+<section class="about">
+
+    <img src="مدخل متجر بإضاءة ذهبية.png" alt="مدخل مقهى مطرة">
+
+    <div class="about-text">
+        <span>حكايتنا</span>
+        <h1>من بيت جدتنا.. إلى فنجانكم</h1>
+
+        <p>
+            كانت جدتنا مطرة تصحينا كل صباح برائحة القهوة،
+            وتجمعنا حولها بدفء البيت ولمّة الأهل.
+            كبرت الحكاية معنا، وبقيت رائحة القهوة مرتبطة
+            بأجمل ذكرياتنا.
+        </p>
+
+        <p>
+            ومن هنا جاءت مطرة، لنشارككم دفء البدايات،
+            وهدوء الصباح، ولحظات القهوة التي تشبه البيت.
+        </p>
+
+        <h3>مَطرة.. حكاية تفوح منها رائحة القهوة.</h3>
+    </div>
+
+</section>
+
+
+<section class="menu-section" id="menu">
+
+    <div class="menu-heading">
+        <span>من مطرة بكل حب</span>
+        <h1>قائمتنا</h1>
+        <p>اختيرت بعناية، لترافق أجمل لحظاتكم.</p>
+    </div>
+
+    <!-- الفلاتر -->
+
+    <div class="menu-filters">
+
+        <button class="filter-btn active" data-filter="all">
+            الكل
+        </button>
+
+        <button class="filter-btn" data-filter="hot">
+            القهوة الساخنة
+        </button>
+
+        <button class="filter-btn" data-filter="cold">
+            القهوة الباردة
+        </button>
+
+        <button class="filter-btn" data-filter="matcha">
+            الماتشا
+        </button>
+
+        <button class="filter-btn" data-filter="dessert">
+            الحلى
+        </button>
+
+    </div>
+
+    <!-- بطاقات المشروبات -->
+
+    <div class="menu-cards">
+
+        <!-- قهوة باردة -->
+
+        <div class="menu-card" data-category="cold">
+
+            <img src="قهوة مطره الباردة وسط الظلال الطبيعية.png" alt="قهوة مطرة الباردة">
+
+            <div class="menu-info">
+                <h3>قهوة مطرة الباردة</h3>
+                <p>قهوة غنية بنكهتها، تقدم باردة لعشاق القهوة.</p>
+
+                <div class="menu-bottom">
+                    <span class="price">18 ر.س</span>
+                    <span class="drink-type">قهوة باردة</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- ماتشا -->
+
+        <div class="menu-card" data-category="matcha">
+
+            <img src="لاتيه ماتشا أخضر بعلامة مطره.png" alt="لاتيه ماتشا">
+
+            <div class="menu-info">
+                <h3>لاتيه ماتشا</h3>
+                <p>ماتشا ممزوجة بالحليب بنكهة ناعمة.</p>
+
+                <div class="menu-bottom">
+                    <span class="price">22 ر.س</span>
+                    <span class="drink-type">ماتشا</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- حلى -->
+
+        <div class="menu-card" data-category="dessert">
+
+            <img src="WhatsApp Image 2026-12-08 at 12.53.48 AM (1).jpeg" alt="حلى مطرة">
+
+            <div class="menu-info">
+                <h3>اسم الحلى</h3>
+                <p>وصف الحلى ومكوناته هنا.</p>
+
+                <div class="menu-bottom">
+                    <span class="price">20 ر.س</span>
+                    <span class="drink-type">حلى</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- قهوة باردة إضافية -->
+
+        <div class="menu-card" data-category="cold">
+
+            <img src="WhatsApp Image 2026-12-06 at 12.12.58 PM.jpeg" alt="آيس لاتيه">
+
+            <div class="menu-info">
+                <h3>آيس لاتيه</h3>
+                <p>إسبريسو مع الحليب البارد والثلج.</p>
+
+                <div class="menu-bottom">
+                    <span class="price">20 ر.س</span>
+                    <span class="drink-type">قهوة باردة</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+ <!-- هنا كمان بيعرض الموقع بس -->
+
+<!-- سكشن موقع المقهى -->
+
+<section class="location-section" id="location">
+
+    <div class="location-text">
+
+        <span>زورونا</span>
+
+        <h1>ننتظركم في مَطرة</h1>
+
+        <p>
+            قهوتكم المفضلة، وأجواء تشبه البيت.
+            يسعدنا أن تكونوا جزءًا من حكايتنا.
+        </p>
+
+        <h3>📍 موقعنا</h3>
+
+        <p>مكة المكرمة - اكتبي عنوان المقهى هنا</p>
+
+        <a href="https://maps.google.com/?q=مقهى+مطره+مكة"
+           target="_blank"
+           class="location-btn">
+            اعرف موقعنا
+        </a>
+
+    </div>
+
+ 
+
+</section>
+
+</main>
+
+
+
+<footer>
+
+<footer class="footer" id="contact">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h1>مَطرة</h1>
+            <p>حكاية تفوح منها رائحة القهوة.</p>
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>تواصلوا معنا</h3>
+
+            <a href="https://www.instagram.com/" target="_blank">
+                Instagram
+            </a>
+
+            <a href="https://wa.me/9665XXXXXXXX" target="_blank">
+                WhatsApp
+            </a>
+
+            <a href="#location">
+                موقعنا
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 مَطرة | جميع الحقوق محفوظة</p>
+    </div>
+
+</footer>
+</footer>
+
+    </body>
+</html>
